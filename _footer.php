@@ -113,33 +113,71 @@
             </div>
         </div>
 
-        <!-- Shield Icon -->
-        <div class="shield-container cursor-pointer hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_15px_rgba(59,130,246,0.2)]">
-            <svg width="40" height="46" viewBox="0 0 32 37" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-10 h-auto">
-                <path d="M8.01369 29.4334L15.7697 34.9734L23.5258 29.4334C27.9934 26.2423 30.6447 21.0901 30.6447 15.6V7.34845L15.7697 0.97345L0.894745 7.34845V15.6C0.894745 21.0901 3.54617 26.2423 8.01369 29.4334Z" fill="url(#paint0_linear_widget)" stroke="url(#paint1_linear_widget)" stroke-width="1.78947"/>
-                <path d="M29.862 7.6424V15.6004C29.8618 20.9459 27.2802 25.9621 22.9303 29.0692L15.4342 34.4227L7.93814 29.0692C3.58839 25.9621 1.00665 20.9459 1.0065 15.6004V7.6424L15.4342 1.45978L29.862 7.6424Z" stroke="url(#paint2_linear_widget)" stroke-width="0.894737"/>
-                <path d="M11.8832 16.9031C12.1259 16.9159 12.2821 17.0551 12.3842 17.1805C12.4338 17.2413 12.4778 17.3076 12.5131 17.3602L12.6118 17.4969L12.6254 17.5145C12.9703 18.0061 13.3439 18.4749 13.7202 18.9598C14.0944 19.442 14.469 19.9379 14.8032 20.4695L14.9223 20.659L14.7475 20.7986C14.134 21.2849 13.5057 21.7488 12.8842 22.2108C12.2615 22.6736 11.6447 23.1351 11.0473 23.6219L11.0395 23.6277L10.8891 23.4276L11.0385 23.6277C10.8308 23.7835 10.5641 24.0277 10.2621 24.1619L10.2221 24.1795L10.1782 24.1824C9.97658 24.1968 9.83033 24.099 9.73773 24.0203C9.69295 23.9823 9.64882 23.938 9.61859 23.909C9.58414 23.8759 9.56139 23.8546 9.54144 23.8406L9.51996 23.826L9.50238 23.8074C9.26567 23.5564 9.00844 23.3309 8.74164 23.0887C8.47862 22.8499 8.20907 22.5975 7.97308 22.3065L7.93109 22.2537L7.92035 22.1873C7.89062 21.9941 7.97752 21.8402 8.04047 21.7469C8.07154 21.7008 8.10941 21.6527 8.13226 21.6219C8.15944 21.5853 8.174 21.5628 8.18207 21.5467L8.19183 21.5272L8.20453 21.5086C9.20896 20.1594 10.2236 18.8668 11.2075 17.5252L11.2123 17.5184L11.2172 17.5125C11.25 17.4732 11.2819 17.431 11.3168 17.3846C11.3506 17.3396 11.3882 17.289 11.4272 17.2401C11.5056 17.1415 11.6019 17.0344 11.728 16.9471L11.7983 16.8983L11.8832 16.9031ZM19.2602 16.9725C19.3478 16.9503 19.4371 16.9551 19.5229 16.9852L19.6069 17.0242L19.6371 17.0408L19.6616 17.0652C19.8447 17.2484 20.0016 17.445 20.1469 17.6375L20.5717 18.201L20.5795 18.2108C21.0226 18.8237 21.4874 19.4182 21.9536 20.0223C22.4185 20.6249 22.8841 21.2354 23.3198 21.8738L23.4272 22.032L23.3032 22.1776C22.7673 22.8027 22.2244 23.4213 21.6196 23.9959L21.6186 23.9949C21.4669 24.1659 21.2645 24.1981 21.0932 24.1639C20.9327 24.1317 20.7881 24.043 20.684 23.952C20.1197 23.5139 19.5519 23.0798 18.9838 22.6473L17.2807 21.3514C17.0105 21.1447 16.7746 20.9091 16.5453 20.6492L16.4096 20.494L16.5356 20.3309C17.2796 19.3637 18.0362 18.3843 18.7631 17.4051L18.7739 17.3904L18.7875 17.3768C18.808 17.3562 18.8312 17.3264 18.8725 17.2742C18.9084 17.2289 18.9573 17.1682 19.0141 17.1151C19.0708 17.0622 19.153 16.9997 19.2602 16.9725ZM21.3627 8.77618C22.0515 9.31192 22.6153 10.0117 23.1752 10.6004H23.1733C23.2616 10.6866 23.3148 10.7924 23.3207 10.9119C23.3263 11.0259 23.2887 11.1256 23.2524 11.1971C23.2157 11.2692 23.1676 11.3353 23.1313 11.3856C23.0899 11.4428 23.0644 11.4777 23.0463 11.5086L23.0385 11.5213L23.0297 11.533C22.4607 12.288 21.889 13.0422 21.3159 13.7957L17.8725 18.3133C17.2997 19.0664 16.7282 19.8197 16.1596 20.574C16.0457 20.7497 15.8519 20.8319 15.6811 20.8475C15.5029 20.8636 15.2848 20.8135 15.143 20.6434L15.1362 20.6346C12.8455 17.6151 10.5714 14.5976 8.26703 11.5945L8.26117 11.5877C8.18838 11.4858 8.07927 11.3285 8.02679 11.1561C7.97059 10.9714 7.97484 10.7418 8.15961 10.5486H8.15863C8.69811 9.93425 9.25419 9.34734 9.85687 8.78986L9.99359 8.6629L10.1547 8.75861C10.8702 9.18491 11.529 9.73589 12.1567 10.2176L13.7836 11.4568L15.4116 12.6844L15.4213 12.6922L15.4301 12.7C15.4921 12.7568 15.5572 12.7887 15.6108 12.7977C15.6577 12.8055 15.7006 12.7977 15.7455 12.7625L15.7553 12.7547C16.6502 12.1186 17.5239 11.4454 18.4018 10.7684C19.2785 10.0923 20.1605 9.4121 21.0649 8.76935L21.2162 8.66193L21.3627 8.77618Z" fill="url(#paint3_linear_widget)" stroke="#4A4A4A" stroke-width="0.5"/>
+        <!-- Shield Icon: selo 18+ no estilo do selo-18.webp, desenhado para 40 px: com 40 px cada unidade do viewBox vale 0,4 px,
+             então os anéis finos do selo grande (canaleta, bisel) viravam borrão e o quadradinho do logo ficava com 6 px.
+             Aqui sobram aro, filete escuro, linha neon e o 18 grande com o + pequeno no alto, que cabe melhor no escudo. -->
+        <div class="shield-container cursor-pointer hover:scale-110 transition-transform duration-300 drop-shadow-[0_3px_10px_rgba(37,99,235,0.55)]">
+            <svg width="40" height="45" viewBox="0 0 100 112" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-10 h-auto" style="overflow:visible" role="img" aria-label="Selo XClickID: idade validada 18+">
                 <defs>
-                    <linearGradient id="paint0_linear_widget" x1="19.5724" y1="-1.71076" x2="9.2829" y2="38.105" gradientUnits="userSpaceOnUse">
-                        <stop stop-color="#0F0F0F"/>
-                        <stop offset="1" stop-color="#050505"/>
+                    <path id="xcw-shape" d="M50 4C62 9.2 76 12 90.5 13 93.6 13.3 95.5 15.4 95.5 18.5V50C95.5 77 77 95.5 50 108.5 23 95.5 4.5 77 4.5 50V18.5C4.5 15.4 6.4 13.3 9.5 13 24 12 38 9.2 50 4Z"/>
+                    <linearGradient id="xcw-rim" x1="20" y1="4" x2="80" y2="108" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#7DB8FF"/>
+                        <stop offset=".4" stop-color="#2F74F0"/>
+                        <stop offset="1" stop-color="#1240B8"/>
                     </linearGradient>
-                    <linearGradient id="paint1_linear_widget" x1="30.7566" y1="0.97345" x2="1.23028" y2="34.9735" gradientUnits="userSpaceOnUse">
-                        <stop offset="0" stop-color="#3B82F6"/>
-                        <stop offset="1" stop-color="#1D4ED8"/>
+                    <!-- luz da borda: forte no alto à esquerda, some rumo à ponta de baixo -->
+                    <linearGradient id="xcw-edge" x1="8" y1="6" x2="78" y2="104" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#FFFFFF"/>
+                        <stop offset=".35" stop-color="#BFDBFF" stop-opacity=".85"/>
+                        <stop offset=".7" stop-color="#7DB8FF" stop-opacity=".35"/>
+                        <stop offset="1" stop-color="#7DB8FF" stop-opacity=".15"/>
                     </linearGradient>
-                    <linearGradient id="paint2_linear_widget" x1="30.4211" y1="0.97345" x2="0.894766" y2="34.9735" gradientUnits="userSpaceOnUse">
-                        <stop offset="0" stop-color="#60A5FA"/>
-                        <stop offset="1" stop-color="#3B82F6"/>
+                    <radialGradient id="xcw-core" cx="50" cy="28" r="72" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#11285F"/>
+                        <stop offset=".6" stop-color="#050C24"/>
+                        <stop offset="1" stop-color="#01030C"/>
+                    </radialGradient>
+                    <linearGradient id="xcw-num" x1="0" y1="38" x2="0" y2="72" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#FFFFFF"/>
+                        <stop offset="1" stop-color="#C9DCFF"/>
                     </linearGradient>
-                    <linearGradient id="paint3_linear_widget" x1="15.6387" y1="8.97345" x2="15.6387" y2="23.9343" gradientUnits="userSpaceOnUse">
-                        <stop stop-color="#8C8C8C"/>
-                        <stop offset="0.220268" stop-color="#C4C4C4"/>
-                        <stop offset="0.454403" stop-color="#E3E3E3"/>
-                        <stop offset="0.841346" stop-color="#F2F2F2"/>
-                        <stop offset="0.995192" stop-color="#BEBEBE"/>
-                    </linearGradient>
+                    <filter id="xcw-halo" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur stdDeviation="3.5"/>
+                    </filter>
+                    <filter id="xcw-bloom" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="1.6" result="b"/>
+                        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                    <filter id="xcw-neon" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="2.2" result="b"/>
+                        <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
                 </defs>
+
+                <!-- brilho azul em volta do escudo -->
+                <use href="#xcw-shape" stroke="#4F9BFF" stroke-width="6" stroke-opacity=".9" filter="url(#xcw-halo)"/>
+
+                <!-- aro azul em relevo -->
+                <use href="#xcw-shape" fill="url(#xcw-rim)"/>
+
+                <!-- luz na quina do aro -->
+                <use href="#xcw-shape" stroke="url(#xcw-edge)" stroke-width="2.6" filter="url(#xcw-bloom)"/>
+
+                <!-- filete escuro separando o aro do miolo, com reflexo fino na beirada -->
+                <use href="#xcw-shape" transform="translate(50 56) scale(.86) translate(-50 -56)" fill="#071440"/>
+                <use href="#xcw-shape" transform="translate(50 56) scale(.86) translate(-50 -56)" stroke="#9CC8FF" stroke-opacity=".45" stroke-width="1.4"/>
+
+                <!-- miolo escuro -->
+                <use href="#xcw-shape" transform="translate(50 56) scale(.81) translate(-50 -56)" fill="url(#xcw-core)"/>
+
+                <!-- linha neon -->
+                <use href="#xcw-shape" transform="translate(50 56) scale(.81) translate(-50 -56)" stroke="#9CCBFF" stroke-width="3" filter="url(#xcw-neon)"/>
+
+                <!-- 18 grande e o + pequeno no alto, à direita -->
+                <g fill="url(#xcw-num)" font-family="Inter, system-ui, sans-serif" font-weight="900">
+                    <text x="45" y="71" text-anchor="middle" font-size="44" letter-spacing="-1.5">18</text>
+                    <text x="67" y="53" font-size="22">+</text>
+                </g>
             </svg>
         </div>
     </div>
