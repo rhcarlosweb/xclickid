@@ -115,7 +115,8 @@
 
         <!-- Shield Icon: selo 18+ no estilo do selo-18.webp, desenhado para 40 px: com 40 px cada unidade do viewBox vale 0,4 px,
              então os anéis finos do selo grande (canaleta, bisel) viravam borrão e o quadradinho do logo ficava com 6 px.
-             Aqui sobram aro, filete escuro, linha neon e o 18 grande com o + pequeno no alto, que cabe melhor no escudo. -->
+             Aqui sobram aro, filete escuro, linha neon e o 18 grande com o + pequeno no alto; o logo vai como selo de
+             verificado no canto de baixo, onde cabe com 13 px (dentro do escudo teria 7 px e sumiria numa tela comum). -->
         <div class="shield-container cursor-pointer hover:scale-110 transition-transform duration-300 drop-shadow-[0_3px_10px_rgba(37,99,235,0.55)]">
             <svg width="40" height="45" viewBox="0 0 100 112" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-10 h-auto" style="overflow:visible" role="img" aria-label="Selo XClickID: idade validada 18+">
                 <defs>
@@ -177,6 +178,15 @@
                 <g fill="url(#xcw-num)" font-family="Inter, system-ui, sans-serif" font-weight="900">
                     <text x="45" y="71" text-anchor="middle" font-size="44" letter-spacing="-1.5">18</text>
                     <text x="67" y="53" font-size="22">+</text>
+                </g>
+                <!-- logo X como selo de verificado no canto de baixo -->
+                <g transform="translate(65 74) scale(0.7692)">
+                    <rect width="41.6" height="41.6" rx="8" fill="#3A7EEE" stroke="#050C24" stroke-width="5.2" paint-order="stroke"/>
+                    <g fill="#F2F2F2">
+                        <path d="M9.65632 12.0085C10.474 11.0772 11.3145 10.1913 12.2231 9.35089C13.2907 9.9869 14.2674 10.8046 15.2441 11.5542C16.9023 12.8262 18.5604 14.0755 20.2186 15.3248C20.4912 15.5747 20.8773 15.6883 21.1953 15.4384C23.9438 13.4849 26.556 11.3043 29.3045 9.35089C30.3266 10.1459 31.1443 11.1681 32.0302 12.0994C32.3482 12.3947 31.9393 12.7581 31.7803 13.0307C28.305 17.6417 24.7615 22.2301 21.2862 26.8411C21.1045 27.1591 20.5593 27.2046 20.3322 26.932C16.8341 22.3209 13.3588 17.7099 9.83803 13.1215C9.61089 12.8035 9.3156 12.3492 9.65632 12.0085Z"/>
+                        <path d="M14.3355 22.6389C14.5627 22.3664 14.7444 22.0484 15.0397 21.8439C15.4713 21.8666 15.6303 22.3209 15.8801 22.6162C16.9477 24.1381 18.197 25.5237 19.1965 27.1137C17.3339 28.5902 15.3804 29.9303 13.5405 31.4295C13.1771 31.7021 12.8364 32.0201 12.4275 32.2018C12.1095 32.2245 11.9278 31.9065 11.7006 31.7475C10.9511 30.9525 10.0652 30.3165 9.38374 29.476C9.33831 29.1808 9.6336 28.9536 9.74718 28.7264C11.2691 26.6821 12.8364 24.6833 14.3355 22.6389Z"/>
+                        <path d="M25.8745 22.4572C26.079 22.2528 26.3061 21.7758 26.6696 21.9802C27.192 22.5026 27.5781 23.1159 28.0324 23.6838C29.3953 25.5691 30.8945 27.3409 32.2119 29.2716C31.3942 30.2256 30.5765 31.1569 29.6679 32.0201C29.418 32.3381 28.9865 32.1564 28.7366 31.9292C27.0103 30.589 25.2612 29.2716 23.5349 27.9541C23.1488 27.6589 22.8081 27.3181 22.4674 26.932C23.6031 25.4555 24.7615 23.9564 25.8745 22.4572Z"/>
+                    </g>
                 </g>
             </svg>
         </div>
